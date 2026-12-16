@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "74243f22f6c72952789bcf16a1b7270646836028e2f9b6517da2c3f9c4efbb13",
-      "source": {
-        "revision": "4dcfc0e5ad8632fcdf2e49b8ed80c742fc5a9c1c",
-        "path": "README.md",
-        "sha256": "b0c267e53c971c07ee5ab218ba77d4871be1c5a6904b0a47ab5edddfdff3c1d6",
-        "authors": [
-          "Joseph O’Rourke"
-        ],
-        "locator": "Problem 61, Partial and Related Results, asymptotic effect of disjointness",
-        "prior_credit": "Joseph O’Rourke wrote this TOPP entry. The final paragraph of TOPP 61 asks about disjointness. We compare extremal counts for equal numbers of balls in general position."
-      },
       "reading": {
         "en": {
           "statement": "Does some integer $k>0$ suffice so that, for all sufficiently large $n$, each general-position family of $n$ unit balls has at most $k$ times as many free tangents as some general-position family of $n$ pairwise disjoint unit balls?",
@@ -35,7 +23,43 @@
           "title": "互不相交会改变自由公切线计数的增长阶吗？",
           "value": "若要求各球两两不交，最大条数能否只损失一个常数因子？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Tangency requires a singleton intersection with a closed ball. A secant has more than one point. Each of the remaining closed balls must be entirely missed.",
+        "correspondence": {
+          "conclusion": "Can one remove overlaps at constant cost in the extremal count?",
+          "correspondence": "The disjoint class is contained in the unrestricted class. Only the reverse comparison up to a fixed factor requires proof. An integer factor suffices by rounding up.",
+          "definitions": "The range of an affine parametrization with a nonzero direction is a line. Set equality identifies different origins and both directions. Squared Euclidean distance defines the closed unit ball.",
+          "hypotheses": "A free tangent is an unoriented affine line in real three-space meeting four distinct closed unit balls in one point each and missing all remaining balls. General position means only finitely many common tangent lines for each four balls and no common tangent for any five.",
+          "reviewer": "site-review-VX-cNYlKHR9zlM0ML393Hhm-Ie5znQr1zgo9rHIXlUs",
+          "scope": "Use the two hypotheses on page 234 of the source cited by TOPP. The counted set is a subset of the finite union of the common tangent sets indexed by all four-element subsets. Its natural cardinality is therefore valid.",
+          "source_statement": "Does some integer $k>0$ suffice so that, for all sufficiently large $n$, each general-position family of $n$ unit balls has at most $k$ times as many free tangents as some general-position family of $n$ pairwise disjoint unit balls?"
+        },
+        "dependencies": "Finite subsets of indices, affine parametrization, finite set cardinality and real arithmetic.",
+        "domains": "Distinct centers indexed by a finite type, triples of real coordinates, and lines as sets of points.",
+        "evidence": {
+          "audit_sha256": "0551d2ed2c71d72d29924fc022e1f04e995317c62e23673a40b5a283a1e98095",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f42e02deeeb22b5b13d7f5bc068671dc8fbdaeb5facd4ac5f569cb1bbd310580"
+        },
+        "nonvacuity": "Any finite number of centers can be placed on a sufficiently dilated finite subarc of a parabola so that no line meets three balls. Each triple has positive minimum strip width in its plane, and there are only finitely many triples.",
+        "preparer": "site-publication-4dcfc0e5ad8632fcdf2e49b8ed80c742fc5a9c1c",
+        "reviewer": "site-review-VX-cNYlKHR9zlM0ML393Hhm-Ie5znQr1zgo9rHIXlUs",
+        "source_sha256": "b0c267e53c971c07ee5ab218ba77d4871be1c5a6904b0a47ab5edddfdff3c1d6",
+        "target_digest": "74243f22f6c72952789bcf16a1b7270646836028e2f9b6517da2c3f9c4efbb13"
+      },
+      "source": {
+        "authors": [
+          "Joseph O’Rourke"
+        ],
+        "locator": "Problem 61, Partial and Related Results, asymptotic effect of disjointness",
+        "path": "README.md",
+        "prior_credit": "Joseph O’Rourke wrote this TOPP entry. The final paragraph of TOPP 61 asks about disjointness. We compare extremal counts for equal numbers of balls in general position.",
+        "revision": "4dcfc0e5ad8632fcdf2e49b8ed80c742fc5a9c1c",
+        "sha256": "b0c267e53c971c07ee5ab218ba77d4871be1c5a6904b0a47ab5edddfdff3c1d6"
+      },
+      "state": "ready",
+      "target_digest": "74243f22f6c72952789bcf16a1b7270646836028e2f9b6517da2c3f9c4efbb13"
     }
   }
 }
