@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "少于四个球无符合条件的切线。恰有四个时避开余球的条件自动成立，闭球严格分离排除边界接触。",
+      "clause": "disjoint",
+      "conclusion": "固定源末段明确问不交性是否改变增长阶。不交构型属于普通构型，反向只需用固定倍数比较同阶数的最大计数。Lean 按每个普通构型比较一个同样大小的不交构型，把所需常数向上取整为正整数。",
+      "definitions": "闭球由平方距离至多一描述，非零方向的仿射值域描述直线，与闭球有唯一公共点刻画相切。",
+      "dependencies": "一般位置将待计数集合包含于有限多个四球共切线集合的并，故自然基数精确计数。退化构型使用实数单射。",
+      "hypotheses": "球指标独立且对应球心不同。一般位置要求任四球共切线有限且任五球无共同切线。第一条允许退化构型。",
+      "nonvacuity": "适当放大有限抛物线上不同球心的位置，使任意三中心构成的点集均无法被单位距离管覆盖，可得到任意球数的一般位置球族。",
+      "quantifiers": "对任意一般位置球族寻找同阶数的一般位置严格不交球族，再比较切线数。",
+      "scope_and_credit": "O’Rourke 记录题库条目。Agarwal 等给出一般位置的近三次界并提出三次猜想，Rubin 给出任意半径的推广。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "少于四个球无符合条件的切线。恰有四个时避开余球的条件自动成立，闭球严格分离排除边界接触。",
+      "clause": "large",
+      "conclusion": "固定源末段明确问不交性是否改变增长阶。不交构型属于普通构型，反向只需用固定倍数比较同阶数的最大计数。Lean 按每个普通构型比较一个同样大小的不交构型，把所需常数向上取整为正整数。",
+      "definitions": "闭球由平方距离至多一描述，非零方向的仿射值域描述直线，与闭球有唯一公共点刻画相切。",
+      "dependencies": "一般位置将待计数集合包含于有限多个四球共切线集合的并，故自然基数精确计数。退化构型使用实数单射。",
+      "hypotheses": "球指标独立且对应球心不同。一般位置要求任四球共切线有限且任五球无共同切线。第一条允许退化构型。",
+      "nonvacuity": "适当放大有限抛物线上不同球心的位置，使任意三中心构成的点集均无法被单位距离管覆盖，可得到任意球数的一般位置球族。",
+      "quantifiers": "对阈值后的每个自然阶数统一使用同一个比较系数，比较构型可逐个选取。",
+      "scope_and_credit": "O’Rourke 记录题库条目。Agarwal 等给出一般位置的近三次界并提出三次猜想，Rubin 给出任意半径的推广。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "少于四个球无符合条件的切线。恰有四个时避开余球的条件自动成立，闭球严格分离排除边界接触。",
+      "clause": "comparison",
+      "conclusion": "固定源末段明确问不交性是否改变增长阶。不交构型属于普通构型，反向只需用固定倍数比较同阶数的最大计数。Lean 按每个普通构型比较一个同样大小的不交构型，把所需常数向上取整为正整数。",
+      "definitions": "闭球由平方距离至多一描述，非零方向的仿射值域描述直线，与闭球有唯一公共点刻画相切。",
+      "dependencies": "一般位置将待计数集合包含于有限多个四球共切线集合的并，故自然基数精确计数。退化构型使用实数单射。",
+      "hypotheses": "球指标独立且对应球心不同。一般位置要求任四球共切线有限且任五球无共同切线。第一条允许退化构型。",
+      "nonvacuity": "适当放大有限抛物线上不同球心的位置，使任意三中心构成的点集均无法被单位距离管覆盖，可得到任意球数的一般位置球族。",
+      "quantifiers": "单个正整数倍数比较同阶数的计数，涵盖极值增长阶的反向大 O 控制。",
+      "scope_and_credit": "O’Rourke 记录题库条目。Agarwal 等给出一般位置的近三次界并提出三次猜想，Rubin 给出任意半径的推广。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f42e02deeeb22b5b13d7f5bc068671dc8fbdaeb5facd4ac5f569cb1bbd310580",
+  "repository": "lean4human/L4H-20261216-095823-DA1A-FreeTangentComparisonForDisjointUnitBalls",
+  "reviewer_operation": "site-review-VX-cNYlKHR9zlM0ML393Hhm-Ie5znQr1zgo9rHIXlUs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "核对固定问题第 61 项中题面、状态和相关结果三处。每条计数对象是无向仿射直线，与四个不同单位闭球各交一点，并和其他每一个闭球没有交点。有限规模界采用原论文的一般位置条件，渐近量词匹配每个条目的上界或下界。固定源末段明确问不交性是否改变增长阶。不交构型属于普通构型，反向只需用固定倍数比较同阶数的最大计数。Lean 按每个普通构型比较一个同样大小的不交构型，把所需常数向上取整为正整数。",
+  "source_digest": "b0c267e53c971c07ee5ab218ba77d4871be1c5a6904b0a47ab5edddfdff3c1d6",
+  "target_id": "proposition"
+}
