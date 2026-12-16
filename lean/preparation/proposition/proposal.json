@@ -1,0 +1,87 @@
+{
+  "clauses": [
+    {
+      "excerpt": "disjoint",
+      "id": "disjoint",
+      "lean_fragment": "Pairwise (fun i j => Disjoint (ball61 (d i)) (ball61 (d j)))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "asymptotically",
+      "id": "large",
+      "lean_fragment": "∀ n : ℕ, N ≤ n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "affects the",
+      "id": "comparison",
+      "lean_fragment": "(free61 c).ncard ≤ k * (free61 d).ncard",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-4dcfc0e5ad8632fcdf2e49b8ed80c742fc5a9c1c",
+  "reading": {
+    "en": {
+      "contribution": "Can one remove overlaps at constant cost in the extremal count?",
+      "credit": "Joseph O’Rourke wrote this TOPP entry. The final paragraph of TOPP 61 asks about disjointness. We compare extremal counts for equal numbers of balls in general position.",
+      "motivation": "The disjoint class is contained in the unrestricted class. Only the reverse comparison up to a fixed factor requires proof. An integer factor suffices by rounding up.",
+      "statement": "Does some integer $k>0$ suffice so that, for all sufficiently large $n$, each general-position family of $n$ unit balls has at most $k$ times as many free tangents as some general-position family of $n$ pairwise disjoint unit balls?",
+      "title": "Does disjointness change the growth of free tangent counts?"
+    },
+    "zh": {
+      "contribution": "若要求各球两两不交，最大条数能否只损失一个常数因子？",
+      "credit": "该条目由 Joseph O’Rourke 撰写。TOPP 第 61 题末段追问互不相交的影响。这里比较相同球数、一般位置下的极值。",
+      "motivation": "互不相交的配置构成子类，只需控制反向比较的常数。",
+      "statement": "是否存在正整数 $k$，使对每个充分大的 $n$ 和任意处于一般位置的 $n$ 个单位球，都存在一组处于一般位置的 $n$ 个两两不交的单位球，使前者的自由公切线条数至多为后者的 $k$ 倍？",
+      "title": "互不相交会改变自由公切线计数的增长阶吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-095823-DA1A-FreeTangentComparisonForDisjointUnitBalls",
+  "review_scope": {
+    "boundary_cases": "Tangency requires a singleton intersection with a closed ball. A secant has more than one point. Each of the remaining closed balls must be entirely missed.",
+    "correspondence": {
+      "conclusion": "Can one remove overlaps at constant cost in the extremal count?",
+      "correspondence": "The disjoint class is contained in the unrestricted class. Only the reverse comparison up to a fixed factor requires proof. An integer factor suffices by rounding up.",
+      "definitions": "The range of an affine parametrization with a nonzero direction is a line. Set equality identifies different origins and both directions. Squared Euclidean distance defines the closed unit ball.",
+      "hypotheses": "A free tangent is an unoriented affine line in real three-space meeting four distinct closed unit balls in one point each and missing all remaining balls. General position means only finitely many common tangent lines for each four balls and no common tangent for any five.",
+      "reviewer": "site-review-VX-cNYlKHR9zlM0ML393Hhm-Ie5znQr1zgo9rHIXlUs",
+      "scope": "Use the two hypotheses on page 234 of the source cited by TOPP. The counted set is a subset of the finite union of the common tangent sets indexed by all four-element subsets. Its natural cardinality is therefore valid.",
+      "source_statement": "Does some integer $k>0$ suffice so that, for all sufficiently large $n$, each general-position family of $n$ unit balls has at most $k$ times as many free tangents as some general-position family of $n$ pairwise disjoint unit balls?"
+    },
+    "dependencies": "Finite subsets of indices, affine parametrization, finite set cardinality and real arithmetic.",
+    "domains": "Distinct centers indexed by a finite type, triples of real coordinates, and lines as sets of points.",
+    "nonvacuity": "Any finite number of centers can be placed on a sufficiently dilated finite subarc of a parabola so that no line meets three balls. Each triple has positive minimum strip width in its plane, and there are only finitely many triples.",
+    "preparer": "site-publication-4dcfc0e5ad8632fcdf2e49b8ed80c742fc5a9c1c",
+    "reviewer": "site-review-VX-cNYlKHR9zlM0ML393Hhm-Ie5znQr1zgo9rHIXlUs",
+    "source_sha256": "b0c267e53c971c07ee5ab218ba77d4871be1c5a6904b0a47ab5edddfdff3c1d6",
+    "target_digest": "74243f22f6c72952789bcf16a1b7270646836028e2f9b6517da2c3f9c4efbb13"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Joseph O’Rourke"
+    ],
+    "locator": "Problem 61, Partial and Related Results, asymptotic effect of disjointness",
+    "path": "README.md",
+    "prior_credit": "Joseph O’Rourke wrote this TOPP entry. The final paragraph of TOPP 61 asks about disjointness. We compare extremal counts for equal numbers of balls in general position.",
+    "revision": "4dcfc0e5ad8632fcdf2e49b8ed80c742fc5a9c1c",
+    "sha256": "b0c267e53c971c07ee5ab218ba77d4871be1c5a6904b0a47ab5edddfdff3c1d6"
+  },
+  "source_digest": "b0c267e53c971c07ee5ab218ba77d4871be1c5a6904b0a47ab5edddfdff3c1d6",
+  "sources": {
+    "README.md": {
+      "sha256": "b0c267e53c971c07ee5ab218ba77d4871be1c5a6904b0a47ab5edddfdff3c1d6"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.SpecialFunctions.Pow.Real\nimport Mathlib.Data.Set.Card\n\nabbrev Point61 := ℝ × ℝ × ℝ\n\ndef ball61 (c : Point61) : Set Point61 :=\n  {p | (p.1-c.1)^2 + (p.2.1-c.2.1)^2 + (p.2.2-c.2.2)^2 ≤ 1}\n\ndef line61 (L : Set Point61) : Prop :=\n  ∃ p v : Point61, v ≠ 0 ∧ L = Set.range (fun t : ℝ => p + t • v)\n\ndef tangent61 (c : Point61) (L : Set Point61) : Prop :=\n  ∃! p, p ∈ L ∧ p ∈ ball61 c\n\ndef general61 {n : ℕ} (c : Fin n → Point61) : Prop :=\n  Function.Injective c ∧\n  (∀ I : Finset (Fin n), I.card = 4 →\n    {L | line61 L ∧ ∀ i ∈ I, tangent61 (c i) L}.Finite) ∧\n  ∀ L, line61 L → ∀ I : Finset (Fin n), I.card = 5 →\n    ¬ ∀ i ∈ I, tangent61 (c i) L\n\ndef free61 {n : ℕ} (c : Fin n → Point61) : Set (Set Point61) :=\n  {L | line61 L ∧ ∃ I : Finset (Fin n), I.card = 4 ∧\n    (∀ i ∈ I, tangent61 (c i) L) ∧\n    ∀ i, i ∉ I → Disjoint L (ball61 (c i))}\n\ndef wishpool_target_prop : Prop :=\n  ∃ k N : ℕ, 0 < k ∧ ∀ n : ℕ, N ≤ n →\n    ∀ c : Fin n → Point61, general61 c →\n    ∃ d : Fin n → Point61, general61 d ∧\n      Pairwise (fun i j => Disjoint (ball61 (d i)) (ball61 (d j))) ∧\n      (free61 c).ncard ≤ k * (free61 d).ncard",
+    "state": "preparing",
+    "target_digest": "74243f22f6c72952789bcf16a1b7270646836028e2f9b6517da2c3f9c4efbb13"
+  },
+  "target_id": "proposition"
+}
