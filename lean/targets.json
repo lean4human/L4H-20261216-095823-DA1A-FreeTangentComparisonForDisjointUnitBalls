@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-095823-DA1A-FreeTangentComparisonForDisjointUnitBalls",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "74243f22f6c72952789bcf16a1b7270646836028e2f9b6517da2c3f9c4efbb13",
+      "source": {
+        "revision": "4dcfc0e5ad8632fcdf2e49b8ed80c742fc5a9c1c",
+        "path": "README.md",
+        "sha256": "b0c267e53c971c07ee5ab218ba77d4871be1c5a6904b0a47ab5edddfdff3c1d6",
+        "authors": [
+          "Joseph O’Rourke"
+        ],
+        "locator": "Problem 61, Partial and Related Results, asymptotic effect of disjointness",
+        "prior_credit": "Joseph O’Rourke wrote this TOPP entry. The final paragraph of TOPP 61 asks about disjointness. We compare extremal counts for equal numbers of balls in general position."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does some integer $k>0$ suffice so that, for all sufficiently large $n$, each general-position family of $n$ unit balls has at most $k$ times as many free tangents as some general-position family of $n$ pairwise disjoint unit balls?",
+          "title": "Does disjointness change the growth of free tangent counts?",
+          "value": "Can one remove overlaps at constant cost in the extremal count?"
+        },
+        "zh": {
+          "statement": "是否存在正整数 $k$，使对每个充分大的 $n$ 和任意处于一般位置的 $n$ 个单位球，都存在一组处于一般位置的 $n$ 个两两不交的单位球，使前者的自由公切线条数至多为后者的 $k$ 倍？",
+          "title": "互不相交会改变自由公切线计数的增长阶吗？",
+          "value": "若要求各球两两不交，最大条数能否只损失一个常数因子？"
+        }
+      }
+    }
+  }
 }
